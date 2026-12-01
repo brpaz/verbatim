@@ -50,8 +50,14 @@
             "matchUpdateTypes": ["major"],
             "automerge": false,
             "reviewers": ["brpaz"]
-        }
-    ],
+        },
+    {
+      "description": "Digest updates have no release timestamp, which keeps minimumReleaseAge pending",
+      "matchManagers": ["github-actions"],
+      "matchUpdateTypes": ["digest", "pin", "pinDigest"],
+      "minimumReleaseAge": null
+    }
+  ],
     "prConcurrentLimit": 5,
     "schedule": ["before 6am on monday"]
 }
